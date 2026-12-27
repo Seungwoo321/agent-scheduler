@@ -147,6 +147,8 @@ See [the schema and recovery contract](docs/schedules.md) and [release verificat
 
 ## Develop
 
+Use the latest Node.js 26 LTS patch for development (run `nvm install` from the repository root if you use nvm). CI also tests Node.js 22 and 24 for compatibility.
+
 ```sh
 npm ci
 npm run lint

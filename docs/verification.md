@@ -12,4 +12,4 @@ Release checks:
 6. Register from two different provider homes and confirm one daemon serves both; open the URL printed by `agent-scheduler ui`, switch tabs, register a terminal schedule from the listed receivers, edit, pause and delete it.
 7. Install both provider plugins from the public Git repository, compare installed bundle bytes, and execute smoke schedules using the installed runtime.
 
-CI targets Node 22/24 on Linux/macOS. Workflow configuration is not evidence of a remote passing run. Provider installation and real terminal tests require the corresponding tools. Transport receipts do not establish the correctness of agent decisions.
+CI targets Node 22/24/26 on Linux/macOS. Workflow configuration is not evidence of a remote passing run. Provider installation and real terminal tests require the corresponding tools. Transport receipts do not establish the correctness of agent decisions.
